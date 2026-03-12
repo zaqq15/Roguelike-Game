@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2dad5f8243622e4bae18e14ed5ab296, type: 3}
+  m_Name: Shield Weapon
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 856196486121418520, guid: 3b8ea38da9aa98e46abeab438a28969d, type: 3}
+  damage: 5
+  speed: 0
+  cooldownDuration: 3
+  pierce: 0
+  level: 1
+  nextLevelPrefab: {fileID: 4323627891304749213, guid: 6960d27308c9eb04ea3458f9a43d97b1, type: 3}
+  icon: {fileID: 489409261, guid: c5171152486647e40a8f3f5903cdf7f1, type: 3}
